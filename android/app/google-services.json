@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "405129055392",
+    "project_id": "p3-firestore",
+    "storage_bucket": "p3-firestore.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:405129055392:android:d77ab4bc5cf7a26c9b4dc5",
+        "android_client_info": {
+          "package_name": "com.example.todo_firestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuL-yX0mQ4jtkLsEGWmlIIhmMJ2AmJEck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
